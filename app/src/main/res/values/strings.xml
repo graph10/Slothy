@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Slothy</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_analytics">Analytics</string>
+    <string name="nav_goals">Goals</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Home -->
+    <string name="home_title">Today</string>
+    <string name="home_subtitle">Keep moving, you\'re doing great!</string>
+    <string name="steps_label">Steps</string>
+    <string name="distance_label">Distance</string>
+    <string name="calories_label">Calories</string>
+    <string name="goal_label">Daily Goal</string>
+    <string name="streak_label">Day Streak</string>
+    <string name="of_goal">of %1$d</string>
+    <string name="motivational_message_1">Every step counts! You\'re amazing!</string>
+    <string name="motivational_message_2">Keep that energy up! You\'re on fire!</string>
+    <string name="motivational_message_3">Small steps lead to big changes!</string>
+    <string name="motivational_message_4">You\'re crushing it today!</string>
+    <string name="motivational_message_5">One step at a time! Keep going!</string>
+
+    <!-- Analytics -->
+    <string name="analytics_title">Analytics</string>
+    <string name="daily_stats">Daily</string>
+    <string name="weekly_stats">Weekly</string>
+    <string name="monthly_stats">Monthly</string>
+    <string name="average_label">Average</string>
+    <string name="total_label">Total</string>
+    <string name="best_label">Best</string>
+    <string name="steps_chart_label">Steps Overview</string>
+    <string name="activity_trend_label">Activity Trend</string>
+
+    <!-- Goals -->
+    <string name="goals_title">Your Goals</string>
+    <string name="goals_subtitle">Set your daily step target and track your progress</string>
+    <string name="daily_goal_title">Daily Step Goal</string>
+    <string name="weekly_goal_title">Weekly Goal</string>
+    <string name="achievements_title">Achievements</string>
+    <string name="goal_5000">Beginner Walker</string>
+    <string name="goal_8000">Active Walker</string>
+    <string name="goal_10000">Fitness Enthusiast</string>
+    <string name="goal_15000">Champion Walker</string>
+    <string name="goal_completed">Goal Achieved!</string>
+    <string name="goal_in_progress">%1$d%% Complete</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Settings</string>
+    <string name="data_generation_title">Generate Activity Data</string>
+    <string name="data_generation_description">Enter your target daily steps and we\'ll generate realistic activity history for you.</string>
+    <string name="target_steps_label">Target Daily Steps</string>
+    <string name="generate_button">Generate Data</string>
+    <string name="clear_data_button">Clear All Data</string>
+    <string name="theme_title">Appearance</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_dark">Dark</string>
+    <string name="theme_system">System Default</string>
+    <string name="about_title">About</string>
+    <string name="about_description">Slothy v1.0.0 - Your friendly walking companion</string>
+    <string name="success_data_generated">Activity data generated successfully!</string>
+    <string name="success_data_cleared">All data cleared!</string>
+    <string name="profile_title">Profile</string>
+    <string name="loading_profile">Loading profile…</string>
+    <string name="error_loading_profile">Could not load profile</string>
+
+    <!-- Common -->
+    <string name="retry">Retry</string>
+    <string name="cancel">Cancel</string>
+    <string name="confirm">Confirm</string>
+    <string name="km_format">%.2f km</string>
+    <string name="cal_format">%d kcal</string>
+    <string name="steps_format">%s</string>
+</resources>
